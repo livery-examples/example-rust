@@ -1,0 +1,35 @@
+{
+  "$once": [
+    "LICENSE",
+    "README.md",
+    "docs/index.md"
+  ],
+  "$workshop-config": {
+    "forge": "https://github.com",
+    "owner": "livery-examples",
+    "sha": "ca565c013fb1ddf2b2e0d96563860d9a41f5fe04"
+  },
+  ".cargo/config.toml": "c8657f2ced4a269195d621a51cb565a64dd4964c9f4672791d4116c1d60e2a10",
+  ".config/nextest.toml": "35864ebb80f7023a3ac0e75aebc3d5251c95b6efc1c126a0b36f878d24788e14",
+  ".coveragerc": "37afe99478750c91f2319defdaf06468a4b9fe3200cb57b9a502f733d0276521",
+  ".gitattributes": "62aac81af75e87a5b4010c992a841f824fda7895885629d65952687a22555f10",
+  ".gitignore": "3938305b622e667a8b8cc1fb402ade179f0dac2d71062e89a45ff4620cf176fd",
+  ".rumdl.toml": "668abc756ab65a744885f0c43734531571821b269557a2b58dd5794431b2837d",
+  ".taplo.toml": "129efa1700c20cfc49056b3324b0252eae7459c166f0eea089a7d2894787ea59",
+  ".vscode/extensions.json": "6c697f3ec904366838d5a2af8982ede6084c5061ca99c7d84ae3ebc3316d6d1a",
+  ".vscode/settings.json": "dcd011462d43c0732a767c43c82e9d26578a6b73b1242dccf5d8b51f9e86f15c",
+  "Cargo.toml": "fbe371b831127567654f80bad360817f0d2eda72ee86fca8d6c36faead51860e",
+  "clippy.toml": "03fc3c27c9321849f2f8647ca062220227f60f1ce644aa2660e5f83465610b3a",
+  "conanws.yml": "e9fa5302251cd9353a413194265da494c5228c1da650bc5ac404c0a5c1eb60af",
+  "mypy.ini": "81818f5c45ee544b2aa06868cc300bcb642cbac115dfe6c86cd8c7916ab71b31",
+  "overrides/main.html": "a125744c2cb1a0910b582115bd24f68fc7f700f08946fde6549bce2d85ca6ea3",
+  "pyproject.toml": "e825212530e317aaa524fbe71b0b0b21b2b3b8a527a076efb6ce869e66759b31",
+  "pyrefly.toml": "d55da39374ad61374a5d4a66f30429a67761edf8f2f355e7f452863aef6af6e4",
+  "pyrightconfig.json": "bfab525d38da2d7d398829a9092f26d2dbb82a239d5ff7503eb793b60eef06e8",
+  "pytest.toml": "0427c0469ce00ea442c9c155b73a1596b6c739d8709590edb3643fbd963b9bea",
+  "ruff.toml": "e7f0812eddd88ed2b5c882048d2125fd35d24f6a4451de6dc92daf5797a67125",
+  "rustfmt.toml": "7a2da6d28f60b50821416caca9245eb3d661eb4364013b94c79fcabd95e59c58",
+  "tasks.py": "7e8d6b67ae153fbb7f4cd6d10f3a8dc41fd50573fcd9e7a64ee3cf6d8129df1d",
+  "ty.toml": "34b9e4b251418cc99157322a4d30c7b93303ad5ff892dfc36df74078fd9950f8",
+  "typos.toml": "4d8f90588008de1d2442d180dac406b869986a8c4b5bb9973028550b17bfe7ac"
+}

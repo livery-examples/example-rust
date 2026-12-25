@@ -1,0 +1,38 @@
+[build-system]
+requires = ["maturin>=1.8,<2"]
+build-backend = "maturin"
+
+[project]
+name = "example-py-rs"
+version = "0.1.0"
+description = "Free-threaded PyO3 mixed-ABI binding crate exposed as example.py_rs."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "Willem Kokke", email = "mail@willem.net" }]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Rust",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Repository = "https://github.com/livery-examples/example-rust"
+
+[tool.uv]
+cache-keys = [
+    { file = "pyproject.toml" },
+    { file = "Cargo.toml" },
+    { file = "src/**/*.rs" },
+    { file = "build.rs" },
+    { file = "../../Cargo.lock" },
+]
+
+[tool.maturin]
+python-source = "src"
+module-name = "example.py_rs._native"
+bindings = "pyo3"
+features = ["extension-module"]

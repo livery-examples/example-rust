@@ -1,0 +1,18 @@
+[package]
+name = "example-py-rs"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Free-threaded PyO3 mixed-ABI binding crate exposed as example.py_rs."
+readme = "README.md"
+license = "MIT"
+
+[lib]
+name = "example_py_rs_native"
+crate-type = ["cdylib"]
+
+[features]
+extension-module = ["pyo3/extension-module"]
+
+[dependencies]
+pyo3 = "0.27"

@@ -1,0 +1,72 @@
+[workspace]
+name = "example-rust"
+description = "Polyglot Rust, C++, and Python monorepo exercising rust, rustfmt, clippy, nextest, maturin, conan, cmake, coverage, and docs."
+namespace = "example"
+authors = [{ name = "Willem Kokke", email = "mail@willem.net" }]
+copyright-year = "2026"
+extensions = [
+    "basedpyright",
+    "changelog",
+    "clang-format",
+    "clang-tidy",
+    "cmake",
+    "coverage",
+    "conan",
+    "mkdocstrings",
+    "mypy",
+    "pages",
+    "pyrefly",
+    "pytest",
+    "queue",
+    "ruff",
+    "rumdl",
+    "clippy",
+    "maturin",
+    "nextest",
+    "rustfmt",
+    "ssh",
+    "ty",
+    "typos",
+    "workflow",
+]
+
+[forge]
+kind = "github"
+
+[owners]
+users = ["willemkokke"]
+
+[dependencies]
+exclude-newer = "30d"
+exclude-newer-allow = ["livery-*"]
+
+[toolroom]
+index = "https://tools.livery.sh/"
+
+[coverage]
+floor = 100
+
+[queue]
+mode = "speculative"
+
+[[registries.python]]
+store = "releases"
+
+[[registries.cargo]]
+store = "releases"
+
+[[destinations.site]]
+name = "docs"
+path = "site"
+provider = "ssh"
+
+[ci]
+runners = ["linux", "macos", "windows"]
+required-context = "gate"
+main-check = "if-unproved"
+
+[[ci.tasks]]
+trigger = "maintenance"
+task = "workflow.canary"
+args = ["--armed", "--release", "--keep-releases=5"]
+access = "write"

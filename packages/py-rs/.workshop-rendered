@@ -1,0 +1,17 @@
+{
+  "$once": [
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md",
+    "docs/index.md",
+    "docs/nav.toml",
+    "pyproject.toml",
+    "src/example/py_rs/__init__.py",
+    "src/example/py_rs/py.typed",
+    "tests/test_py_rs_package.py"
+  ],
+  ".clang-format": "5a51ebc16d51b42578c1aa51443f4f2985f09c8bfacb0859ba77a3a0d6482bd1",
+  ".clang-tidy": "b9e6460c4550a53b251c35ce69f117a36145e92e35978a7aefc91982eb6138c1",
+  ".gitignore": "6c377ea058dda48aa37343a2c6eb1f1dba4c315066f63c70a0d8f58ea2548f6f",
+  "cliff.toml": "92af2833b9d9aa22a38c80ba7bfcdcc51edac6ca2b14f3c784cfccf8a7d3c34e"
+}

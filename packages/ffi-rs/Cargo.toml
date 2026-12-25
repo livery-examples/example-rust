@@ -1,0 +1,17 @@
+[package]
+name = "example-ffi-rs"
+version = "0.1.0"
+edition = "2024"
+description = "Rust C-ABI library exporting cbindgen headers and Conan artifacts."
+publish = false
+readme = "README.md"
+license = "MIT"
+authors = ["Willem Kokke <mail@willem.net>"]
+repository = "https://github.com/livery-examples/example-rust"
+
+[lib]
+
+[dependencies]
+
+[build-dependencies]
+cbindgen = "0.28"

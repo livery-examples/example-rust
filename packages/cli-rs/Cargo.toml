@@ -1,0 +1,13 @@
+[package]
+name = "example-cli-rs"
+version = "0.1.0"
+edition = "2024"
+description = "Publishable Rust CLI binary reporting CRC32 checksums via example-core-rs."
+publish = true
+readme = "README.md"
+license = "MIT"
+authors = ["Willem Kokke <mail@willem.net>"]
+repository = "https://github.com/livery-examples/example-rust"
+
+[dependencies]
+example-core-rs = { path = "../core-rs", version = "0.1.0" }

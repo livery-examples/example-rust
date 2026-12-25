@@ -1,0 +1,6 @@
+[maturin]
+wheel-platforms = ["linux", "macos", "windows"]
+wheel-builder = "host"
+
+[wheels]
+abi = "mixed"
