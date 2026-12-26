@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "mined-at": "e56ffce0491e3cca54828de17afca005ad3334e7",
+ "members": [
+  {
+   "dir": "cpp-codec",
+   "name": "example-cpp-codec",
+   "version": "0.1.0"
+  },
+  {
+   "dir": "core-rs",
+   "name": "example-core-rs",
+   "version": "0.1.0"
+  },
+  {
+   "dir": "cli-rs",
+   "name": "example-cli-rs",
+   "version": "0.1.0"
+  },
+  {
+   "dir": "ffi-rs",
+   "name": "example-ffi-rs",
+   "version": "0.1.0"
+  },
+  {
+   "dir": "cpp-consumer",
+   "name": "example-cpp-consumer",
+   "version": "0.1.0"
+  },
+  {
+   "dir": "py-rs",
+   "name": "example-py-rs",
+   "version": "0.1.0"
+  }
+ ]
+}
