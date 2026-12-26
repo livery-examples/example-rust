@@ -1,5 +1,4 @@
-#include <cstdint>
-#include <limits>
+#include <stdint.h>
 
 #include "cpp_consumer.h"
 
@@ -8,7 +7,7 @@ int main() {
     if (example_cpp_consumer::checked_add(20, 22, &out) != 0 || out != 42) {
         return 1;
     }
-    const int32_t max_val = std::numeric_limits<int32_t>::max();
+    const int32_t max_val = INT32_MAX;
     if (example_cpp_consumer::checked_add(max_val, 1, &out) != -2) {
         return 1;
     }

@@ -1,6 +1,12 @@
 cmake_minimum_required(VERSION 3.24)
 project(cpp_consumer CXX)
 
+if(MSVC AND DEFINED CMAKE_PROJECT_INCLUDE)
+  string(REGEX REPLACE "/O[12x]|/Ob[12]" "" CMAKE_CXX_FLAGS_RELEASE "${CMAKE_CXX_FLAGS_RELEASE}")
+  add_compile_options(/Zi /Od /Ob0)
+  add_link_options(/DEBUG:FULL)
+endif()
+
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
