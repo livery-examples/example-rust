@@ -9,8 +9,12 @@ format follows [Keep a Changelog](https://keepachangelog.com/), the
 project adheres to [Semantic Versioning](https://semver.org/), and
 while it is pre-1.0 a minor version may include breaking changes.
 
-## [0.1.0]
+## [0.1.0] - 2026-12-26
 
 ### Added
 
-- Package born from the workshop template.
+- Initial polyglot Rust, C++, and Python example repository by @willemkokke
+
+### Fixed
+
+- Avoid array header under Windows clang-tidy 23 by @willemkokke
