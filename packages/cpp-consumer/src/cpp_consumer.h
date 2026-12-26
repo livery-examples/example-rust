@@ -1,7 +1,7 @@
 #ifndef EXAMPLE_CPP_CONSUMER_H
 #define EXAMPLE_CPP_CONSUMER_H
 
-#include <cstdint>
+#include <stdint.h>
 
 namespace example_cpp_consumer {
 
