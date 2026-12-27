@@ -7,7 +7,7 @@
   "$workshop-config": {
     "forge": "https://github.com",
     "owner": "livery-examples",
-    "sha": "ca565c013fb1ddf2b2e0d96563860d9a41f5fe04"
+    "sha": "d7020d9c90e91a794fe9072074c99357871e2feb"
   },
   ".cargo/config.toml": "c8657f2ced4a269195d621a51cb565a64dd4964c9f4672791d4116c1d60e2a10",
   ".config/nextest.toml": "35864ebb80f7023a3ac0e75aebc3d5251c95b6efc1c126a0b36f878d24788e14",
