@@ -292,6 +292,60 @@ wheels = [{ url = "https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b
 version = "1.40.2"
 source = "https://tools.livery.sh/"
 
+[tools.basedpyright.graph]
+format = "npm-lock"
+digest = "sha256:585ec4c362d35bdd3a6be5ee002d899a1b378c6d0148e06262cbc82f3b1935bd"
+by = "node 26.14.0"
+content = '''
+{
+  "name": "graph",
+  "version": "0.0.0",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {
+    "": {
+      "name": "graph",
+      "version": "0.0.0",
+      "dependencies": {
+        "basedpyright": "1.40.2"
+      }
+    },
+    "node_modules/basedpyright": {
+      "version": "1.40.2",
+      "resolved": "https://registry.npmjs.org/basedpyright/-/basedpyright-1.40.2.tgz",
+      "integrity": "sha512-9uld8+5tZC2Gxf8nIynyunK0N4xn01W1ApzLMXDAcuA8uJq2QSfldYn9gSbxn9MWR8wmHDo7GaEHLhlnLFHaJA==",
+      "license": "MIT",
+      "bin": {
+        "basedpyright": "index.js",
+        "basedpyright-langserver": "langserver.index.js",
+        "pyright": "index.js",
+        "pyright-langserver": "langserver.index.js"
+      },
+      "engines": {
+        "node": ">=14.0.0"
+      },
+      "optionalDependencies": {
+        "fsevents": "~2.3.3"
+      }
+    },
+    "node_modules/fsevents": {
+      "version": "2.3.3",
+      "resolved": "https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz",
+      "integrity": "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==",
+      "hasInstallScript": true,
+      "license": "MIT",
+      "optional": true,
+      "os": [
+        "darwin"
+      ],
+      "engines": {
+        "node": "^8.16.0 || ^10.6.0 || >=11.0.0"
+      }
+    }
+  }
+}
+'''
+
 [tools.cargo_nextest]
 version = "0.9.154"
 source = "https://tools.livery.sh/"
