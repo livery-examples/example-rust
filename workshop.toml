@@ -60,8 +60,12 @@ name = "docs"
 path = "site"
 provider = "ssh"
 
+[tests]
+selection = "on"
+
 [ci]
 runners = ["linux", "macos", "windows"]
+affected-legs = true
 required-context = "gate"
 main-check = "if-unproved"
 

@@ -87,7 +87,7 @@ jobs:
         if: env.WORKSHOP_RUNNER_CACHE_DIR == ''
         with:
           path: ${{ runner.temp }}/uv-cache
-          key: uv-${{ runner.os }}-${{ runner.arch }}-6f53bbfc20a769ae
+          key: uv-${{ runner.os }}-${{ runner.arch }}-47f3ea5408cbb114
           restore-keys: uv-${{ runner.os }}-${{ runner.arch }}-
       - name: "Enter the workspace"
         shell: bash
@@ -185,7 +185,7 @@ jobs:
         if: env.WORKSHOP_RUNNER_CACHE_DIR == ''
         with:
           path: ${{ runner.temp }}/uv-cache
-          key: uv-${{ runner.os }}-${{ runner.arch }}-6f53bbfc20a769ae
+          key: uv-${{ runner.os }}-${{ runner.arch }}-47f3ea5408cbb114
           restore-keys: uv-${{ runner.os }}-${{ runner.arch }}-
       - name: "Cache toolroom"
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -205,7 +205,7 @@ jobs:
         env:
           WORKSHOP_UV_VERSION: 0.13.12
           UV_PYTHON: 3.14
-          WORKSHOP_SYNC_TOOLS: "abi3audit,basedpyright,clang_format,cmake,conan,dotnet_coverage,git_cliff,llvm_tools,ninja,pkgconf,pyrefly,ruff,rumdl,rust,ty,typos"
+          WORKSHOP_SYNC_TOOLS: "abi3audit,basedpyright,clang_format,cmake,conan,dotnet_coverage,git_cliff,llvm_tools,ninja,node,pkgconf,pyrefly,ruff,rumdl,rust,ty,typos"
           WORKSHOP_SKIP_NATIVE_SYNC: 1
         run: "bash setup.sh github"
       - name: "Static checks"
@@ -309,7 +309,7 @@ jobs:
         if: env.WORKSHOP_RUNNER_CACHE_DIR == ''
         with:
           path: ${{ runner.temp }}/uv-cache
-          key: uv-${{ runner.os }}-${{ runner.arch }}-6f53bbfc20a769ae
+          key: uv-${{ runner.os }}-${{ runner.arch }}-47f3ea5408cbb114
           restore-keys: uv-${{ runner.os }}-${{ runner.arch }}-
       - name: "Cache toolroom"
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -453,7 +453,7 @@ jobs:
         if: env.WORKSHOP_RUNNER_CACHE_DIR == ''
         with:
           path: ${{ runner.temp }}/uv-cache
-          key: uv-${{ runner.os }}-${{ runner.arch }}-6f53bbfc20a769ae
+          key: uv-${{ runner.os }}-${{ runner.arch }}-47f3ea5408cbb114
           restore-keys: uv-${{ runner.os }}-${{ runner.arch }}-
       - name: "Enter the workspace"
         shell: bash
