@@ -9,7 +9,7 @@ license = "MIT"
 
 [lib]
 name = "example_py_rs_native"
-crate-type = ["cdylib"]
+crate-type = ["cdylib", "rlib"]
 
 [features]
 extension-module = ["pyo3/extension-module"]
