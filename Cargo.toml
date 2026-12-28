@@ -7,6 +7,7 @@ members = [
     "packages/ffi-rs",
     "packages/py-rs",
 ]
+exclude = [".workshop"]
 
 # -- workshop: region tables, yours to edit; the render keeps it --
 # -- workshop: end tables --
