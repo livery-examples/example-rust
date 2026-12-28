@@ -1,6 +1,6 @@
 [package]
 name = "example-ffi-rs"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Rust C-ABI library exporting cbindgen headers and Conan artifacts."
 publish = false

@@ -1,0 +1,11 @@
+{
+ "schema": 1,
+ "mined-at": "5e4700f70f9143f9145be8c402574b51d5b2678c",
+ "members": [
+  {
+   "dir": "ffi-rs",
+   "name": "example-ffi-rs",
+   "version": "0.1.1"
+  }
+ ]
+}

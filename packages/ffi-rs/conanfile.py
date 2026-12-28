@@ -54,7 +54,7 @@ class FfiRsConan(ConanFile):
     """Build and package the C-ABI Rust library via ``cargo rustc``."""
 
     name = "example-ffi-rs"
-    version = "0.1.0"
+    version = "0.1.1"
     package_type = "library"
     settings = "os", "compiler", "build_type", "arch"
     options: ClassVar = {"shared": [True, False]}
