@@ -847,16 +847,16 @@ wheels = [
 
 [[package]]
 name = "livery-extensions-clippy"
-version = "0.1.1"
+version = "0.1.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "livery-extensions-rust" },
     { name = "livery-footman" },
     { name = "livery-workshop" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/87/8b/1d4bd433b950e880e455099c65f425242a2b76a8efdcf84b823d0c97bfbb/livery_extensions_clippy-0.1.1.tar.gz", hash = "sha256:4c41c9f3844c4684c1ed577e944b666709befeebe8a012bcf408febefbd9bfaf", size = 4177, upload-time = "2026-12-28T08:32:17.444Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/59/2b/dd90128be22b4166c8c6113c7b3d9018e61a8b00e1235ab68fac208c7588/livery_extensions_clippy-0.1.2.tar.gz", hash = "sha256:8a074486ee9dcee1ff9cd37397a66d33fa0fdae064af3ca6e3bba912e0e4b14d", size = 8666, upload-time = "2026-12-29T06:05:25.892Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1e/c1/fc72582492edaca0f11dd0f94e4b0782db28fe3a7f31a7eb5c6de0f202ba/livery_extensions_clippy-0.1.1-py3-none-any.whl", hash = "sha256:f8338cfad695a8389a634637f99b4d269faf9f3ff2455647339b01aae982c152", size = 6240, upload-time = "2026-12-28T08:32:14.09Z" },
+    { url = "https://files.pythonhosted.org/packages/76/e2/bff11e1d6c5ed248c0c90b35b84524f2b3e084d098c4841acad7e1dcb85f/livery_extensions_clippy-0.1.2-py3-none-any.whl", hash = "sha256:a13bc3c89574d8e6e911ec975df75ec84b81e7538e6da1cb9106300bd5cef160", size = 11024, upload-time = "2026-12-29T06:05:23.415Z" },
 ]
 
 [[package]]
@@ -935,7 +935,7 @@ wheels = [
 
 [[package]]
 name = "livery-extensions-maturin"
-version = "0.1.5"
+version = "0.1.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "livery-extensions-coverage" },
@@ -946,9 +946,9 @@ dependencies = [
     { name = "livery-tools" },
     { name = "livery-workshop" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c9/59/60845cf2bd6a36f205ec9aed50900dc6c83f2df2e88b0e5ca09881752221/livery_extensions_maturin-0.1.5.tar.gz", hash = "sha256:5264634993f3dae6a278c21e6eb5d724b0729e5f9dd3318e189f51c03d938ce5", size = 26944, upload-time = "2026-12-28T08:32:15.378Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4a/5d/5d97cdb1accae8d02eecd505f8e6a630400c949389b4c12a2835d834dcdc/livery_extensions_maturin-0.1.6.tar.gz", hash = "sha256:8ed9219850928087b92e7b7f076a135224080a2d44aa0b9dc8452ee9a0ff6c9f", size = 30953, upload-time = "2026-12-29T06:05:24.832Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f7/8d/aa70de7948e3cb3af3a779d5775e0eaa5508206db46790ef7870d3767b19/livery_extensions_maturin-0.1.5-py3-none-any.whl", hash = "sha256:f3def6c7a7f39b0dba80731859c6d53e29a290362c8703a5af3f36480e22f726", size = 37034, upload-time = "2026-12-28T08:32:14.123Z" },
+    { url = "https://files.pythonhosted.org/packages/46/78/26eb66b86322a784016b577663ef21f35d9416f7456e742ac767cebed3cc/livery_extensions_maturin-0.1.6-py3-none-any.whl", hash = "sha256:10085d0963587f0f52013be7458ffd734b92f6877fe01895b99afb847720d23f", size = 41400, upload-time = "2026-12-29T06:05:23.481Z" },
 ]
 
 [[package]]
@@ -981,7 +981,7 @@ wheels = [
 
 [[package]]
 name = "livery-extensions-nextest"
-version = "0.1.1"
+version = "0.1.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "livery-extensions-coverage" },
@@ -989,9 +989,9 @@ dependencies = [
     { name = "livery-footman" },
     { name = "livery-workshop" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/67/03/7a0980f8d87e034f52b2d02933003cc30cd8e6f76449c472f0b9bd58e3bb/livery_extensions_nextest-0.1.1.tar.gz", hash = "sha256:642503504108ab66410ce74d27df57f2be3b07f01d0e119d67a4de2686aa9396", size = 9784, upload-time = "2026-12-28T08:32:16.283Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e2/56/d34734df69e56040654c791ae92e72126178e4984e6f5de366f52889b745/livery_extensions_nextest-0.1.2.tar.gz", hash = "sha256:b6cebb1a159d284f596a937d39e34c4b6d5a6abd20fad0c57517c10fdbb2d067", size = 13786, upload-time = "2026-12-29T06:05:24.186Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c8/1e/8ebf4c19ad7326bb5c696c304d8ff42f664881bce6afcf749dde4d1b3bc8/livery_extensions_nextest-0.1.1-py3-none-any.whl", hash = "sha256:82b7052a62128c9fa26d893454341b0ba8f816c46004790a6307e4bbb6d80dff", size = 11795, upload-time = "2026-12-28T08:32:14.089Z" },
+    { url = "https://files.pythonhosted.org/packages/e2/3e/698ee0e688305dbe55b660a0a0f245e5009f104ce6096d91db32b1008a77/livery_extensions_nextest-0.1.2-py3-none-any.whl", hash = "sha256:9de93c611798df041f1a943856b67fe776aeeb97292de5c8643719cd3b3692ef", size = 16184, upload-time = "2026-12-29T06:05:23.414Z" },
 ]
 
 [[package]]
@@ -1090,7 +1090,7 @@ wheels = [
 
 [[package]]
 name = "livery-extensions-rust"
-version = "0.1.11"
+version = "0.1.12"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "livery-extensions-conan" },
@@ -1099,23 +1099,23 @@ dependencies = [
     { name = "livery-toolroom" },
     { name = "livery-workshop" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9b/ff/362c7ee635109cf238091e65220b9ee272db19375e4eed0931a298c972df/livery_extensions_rust-0.1.11.tar.gz", hash = "sha256:00d45659a8a5db87cf8bb06b273a73aeb55fa90f2ad33ddea7ed037a7aa5ca2a", size = 80405, upload-time = "2026-12-29T00:00:47.844Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/94/2e/2dfb61f45f9cc066709e35f97285a94e555ad837fecb6027f2888fd4464a/livery_extensions_rust-0.1.12.tar.gz", hash = "sha256:487314fae9612e027c632758f2c30e53fb62a58aed01e10fe5f6f2f6e5366fce", size = 82558, upload-time = "2026-12-29T06:05:15.353Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/dd/11/5f0a41607fb1c3faa45af71ea63f5b370fbe8968e2993e5f4bd90558f3ca/livery_extensions_rust-0.1.11-py3-none-any.whl", hash = "sha256:512346b3129f8e9bfcdc95a896dec468c76c924822f111fa11832a4f32654892", size = 99958, upload-time = "2026-12-29T00:00:46.938Z" },
+    { url = "https://files.pythonhosted.org/packages/7e/e8/0d6dcae5a0b6019abb64903900cb2b2682dea52de99853dc602fe93a2b4a/livery_extensions_rust-0.1.12-py3-none-any.whl", hash = "sha256:42a9fae5e9cdf37436ef06e71baef9aefdc25528096cf64566f1995f7a1613b8", size = 102587, upload-time = "2026-12-29T06:05:14.358Z" },
 ]
 
 [[package]]
 name = "livery-extensions-rustfmt"
-version = "0.1.1"
+version = "0.1.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "livery-extensions-rust" },
     { name = "livery-footman" },
     { name = "livery-workshop" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/16/71/0c7a640980d869e6aed251eda3d42217937d7fa1e171da46641698269678/livery_extensions_rustfmt-0.1.1.tar.gz", hash = "sha256:9f497d376b92deafdda56f4e471052c4eddd5fe09bfccf39a487ad801a099da2", size = 4385, upload-time = "2026-12-28T08:32:14.703Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/41/9e/0b623ecca7b63f64a7514dfae7d23ebfd5d7f212778533e078985d7ceb8b/livery_extensions_rustfmt-0.1.2.tar.gz", hash = "sha256:414e676a0b748e96044614d0cb973376b94b496c76cfad1a3cc6293067323b54", size = 8321, upload-time = "2026-12-29T06:05:27.097Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/da/91/a46d312fdc64400cb4b6e8e413a5df11539b63b10dcbef4a3f915dad489d/livery_extensions_rustfmt-0.1.1-py3-none-any.whl", hash = "sha256:c3db81a15e1b00d935e82dbd971cf54aef23f2e6245376c3536f20b3ba7e7bba", size = 6466, upload-time = "2026-12-28T08:32:14.074Z" },
+    { url = "https://files.pythonhosted.org/packages/85/bf/7207dfbbff1a40209811a51841f68a83429af184e45f0babd389a46ff1e3/livery_extensions_rustfmt-0.1.2-py3-none-any.whl", hash = "sha256:bab32423150d98ac55f65322b33a4f3d947024e579e2ed56adc48f0b7cd040f9", size = 10689, upload-time = "2026-12-29T06:05:23.426Z" },
 ]
 
 [[package]]
@@ -1159,7 +1159,7 @@ wheels = [
 
 [[package]]
 name = "livery-extensions-workflow"
-version = "0.7.6"
+version = "0.7.7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "livery-footman" },
@@ -1168,9 +1168,9 @@ dependencies = [
     { name = "livery-tools" },
     { name = "livery-workshop" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/26/25/60547556a27ca1301d61251c44a61db99745295bc0aa770acf978044b6d6/livery_extensions_workflow-0.7.6.tar.gz", hash = "sha256:95f99ce7fddb7f7eb6906c2f9bb114275a6d08ca9a7f213302a9a340211dc51e", size = 125384, upload-time = "2026-12-29T03:24:06.573Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/dd/30/940d52946e76e5011028bc9d158fbb06d23beb30f36cd9ec53625963952e/livery_extensions_workflow-0.7.7.tar.gz", hash = "sha256:215d82808faaeea864f6dbbfa0bc9bf61db6377b82bdff3404a47b3c9c89e604", size = 125325, upload-time = "2026-12-29T06:05:16.369Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e4/1f/b5e07594172e15cf6a261de52b89b422e7ced9cbb9fff779e2828c11cf79/livery_extensions_workflow-0.7.6-py3-none-any.whl", hash = "sha256:d8c3a702eb3eb5eb745ef5685bb3dd63f2953bb9e07b99cccf58c004fd2ca10a", size = 140589, upload-time = "2026-12-29T03:24:05.645Z" },
+    { url = "https://files.pythonhosted.org/packages/36/44/bb711f82a15caf8ec4adf988e1c3a010bf93b274a6e003a58a7845cff085/livery_extensions_workflow-0.7.7-py3-none-any.whl", hash = "sha256:085a953bd502bb8b0238d899413a3ac34b32e481f70180d5b8f9fc576cec87e3", size = 140527, upload-time = "2026-12-29T06:05:14.38Z" },
 ]
 
 [[package]]
