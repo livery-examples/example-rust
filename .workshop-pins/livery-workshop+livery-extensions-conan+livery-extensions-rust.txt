@@ -224,9 +224,9 @@ livery-extensions-conan==0.3.6 \
     --hash=sha256:fe2a941f27eada511c7400447da18a7b6bd27b7911f41b0baca9cce18b36747b
 livery-extensions-cpp==0.2.2 \
     --hash=sha256:fa2f779ac21e6bf76827e31403719d0095ebd5585ec43b04af9f171c366ff13b
-livery-extensions-rust==0.1.10 \
-    --hash=sha256:9a86d7925eb263a67e4bd4449d34b4fbd0a13ef5884aea3e46f655a8a3051c1d \
-    --hash=sha256:ed18b60d3f2b5db79ef7a107364382706c0d5d0d5a06deaa3a43f08dd145be55
+livery-extensions-rust==0.1.11 \
+    --hash=sha256:00d45659a8a5db87cf8bb06b273a73aeb55fa90f2ad33ddea7ed037a7aa5ca2a \
+    --hash=sha256:512346b3129f8e9bfcdc95a896dec468c76c924822f111fa11832a4f32654892
 livery-footman==0.67.2 \
     --hash=sha256:ad2d1644d97e5c837e10738fb0ed30cd2e8673068e32246602f7d696136144d5 \
     --hash=sha256:f5697183cf1d2f1a5935f8e5d2f33b1491cc899dacbde7cca8ba8c26286d22e6

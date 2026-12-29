@@ -1090,7 +1090,7 @@ wheels = [
 
 [[package]]
 name = "livery-extensions-rust"
-version = "0.1.10"
+version = "0.1.11"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "livery-extensions-conan" },
@@ -1099,9 +1099,9 @@ dependencies = [
     { name = "livery-toolroom" },
     { name = "livery-workshop" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/10/c8/0601a25c1db58257f55a199481d8a830da5d7a6e17f48f004a7e7db84e7b/livery_extensions_rust-0.1.10.tar.gz", hash = "sha256:9a86d7925eb263a67e4bd4449d34b4fbd0a13ef5884aea3e46f655a8a3051c1d", size = 76339, upload-time = "2026-12-28T22:19:32.698Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9b/ff/362c7ee635109cf238091e65220b9ee272db19375e4eed0931a298c972df/livery_extensions_rust-0.1.11.tar.gz", hash = "sha256:00d45659a8a5db87cf8bb06b273a73aeb55fa90f2ad33ddea7ed037a7aa5ca2a", size = 80405, upload-time = "2026-12-29T00:00:47.844Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d5/f7/c8e84dac983d99fdb39aeee4ebb829ce2af0faad15b2956686a2e0b197c7/livery_extensions_rust-0.1.10-py3-none-any.whl", hash = "sha256:ed18b60d3f2b5db79ef7a107364382706c0d5d0d5a06deaa3a43f08dd145be55", size = 95476, upload-time = "2026-12-28T22:19:31.876Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/11/5f0a41607fb1c3faa45af71ea63f5b370fbe8968e2993e5f4bd90558f3ca/livery_extensions_rust-0.1.11-py3-none-any.whl", hash = "sha256:512346b3129f8e9bfcdc95a896dec468c76c924822f111fa11832a4f32654892", size = 99958, upload-time = "2026-12-29T00:00:46.938Z" },
 ]
 
 [[package]]
