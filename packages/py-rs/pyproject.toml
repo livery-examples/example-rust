@@ -4,7 +4,7 @@ build-backend = "maturin"
 
 [project]
 name = "example-py-rs"
-version = "0.1.0"
+version = "0.1.1"
 description = "Free-threaded PyO3 mixed-ABI binding crate exposed as example.py_rs."
 readme = "README.md"
 license = "MIT"

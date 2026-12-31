@@ -1,0 +1,11 @@
+{
+ "schema": 1,
+ "mined-at": "6f3b1def50e8c43d26ca6eb779389733d9ae16a1",
+ "members": [
+  {
+   "dir": "py-rs",
+   "name": "example-py-rs",
+   "version": "0.1.1"
+  }
+ ]
+}
