@@ -1,0 +1,1 @@
+{"branch": "workflow-release-ffi-rs", "kind": "direct", "legs": ["test-linux-3.14", "test-macos-3.14", "test-windows-3.14"], "run": "52317956684", "schema": 1, "sha": "00abcf698f9a5a0ff8fab65b22e9d700106eb313", "tree": "0d0c7bf1a0642165091c0415285045fad5ce0163", "when": "2026-12-28T15:10:24.616780+00:00"}

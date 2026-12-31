@@ -1,0 +1,1 @@
+{"branch": "feat-tighten-narrowing", "kind": "direct", "legs": ["test-linux-3.14", "test-macos-3.14", "test-windows-3.14"], "run": "52361647961", "schema": 1, "sha": "ae3f350ad0beb28bd117ee1d273058077a10bea1", "tree": "277a45f96954af22fc3196a7f46c850cd1577d89", "when": "2026-12-28T18:53:26.581482+00:00"}
