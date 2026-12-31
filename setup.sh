@@ -103,6 +103,7 @@ if [ "${WORKSHOP_SYNC_TOOLS+set}" = set ]; then
         export WORKSHOP_SKIP_TOOLS
     fi
 fi
+case "${OSTYPE:-}" in msys*|cygwin*|win32*) _devnull=NUL ;; *) _devnull=/dev/null ;; esac
 _cache_root="${WORKSHOP_RUNNER_CACHE_DIR:-}"
 _cache_root="${_cache_root%/}"
 _slot="${WORKSHOP_RUNNER_SLOT:-}"
@@ -120,16 +121,17 @@ if [ -n "$_cache_root" ]; then
 elif [ -n "$_place" ]; then
     _declared CARGO_HOME "$_place"/cargo always rust 'cargo'"'"'s registry and git caches live per CI job, loop pass and scale fixture when {place} is named'
 fi
+_declared LLVM_PROFILE_FILE "$_devnull" '' maturin 'suppress default_*.profraw dumps from instrumented native extensions outside measured test runs'
 # Any uv on PATH bootstraps the venv and the first sync; when none is
 # present, install the lock's pin once under the runner's data
 # directory. Once `fm sync --locked` and the emission below run,
 # PATH leads with the tool store's pinned uv, so the project always
 # runs the pinned version.
-_pin="0.13.12"
+_pin="0.13.10"
 if ! command -v uv >/dev/null 2>&1; then
     _uv_dir="${FOOTMAN_DATA_DIR:-$HOME/.local/share/footman}/uv/${_pin:-any}"
     if [ ! -x "$_uv_dir/uv" ]; then
-        curl -LsSf https://astral.sh/uv/0.13.12/install.sh | env UV_UNMANAGED_INSTALL="$_uv_dir" sh >&2
+        curl -LsSf https://astral.sh/uv/0.13.10/install.sh | env UV_UNMANAGED_INSTALL="$_uv_dir" sh >&2
     fi
     PATH="$_uv_dir:$PATH"
     export PATH
