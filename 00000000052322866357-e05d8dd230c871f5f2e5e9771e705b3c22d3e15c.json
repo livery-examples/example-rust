@@ -1,0 +1,1 @@
+{"commit": "e05d8dd230c871f5f2e5e9771e705b3c22d3e15c", "runs": {"52317956684": {"event": "push", "ref": "workflow-release-ffi-rs", "run": "52317956684"}, "52322866357": {"event": "workflow_run", "ref": "main", "run": "52322866357"}}, "schema": 1, "when": "2026-12-28T15:11:05.513157+00:00"}

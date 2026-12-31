@@ -1,0 +1,1 @@
+{"commit": "32f16ee5965ead1329bb9230ab6fbc77c9384ef6", "runs": {"52361647961": {"event": "push", "ref": "feat-tighten-narrowing", "run": "52361647961"}, "52362638645": {"event": "workflow_run", "ref": "main", "run": "52362638645"}}, "schema": 1, "when": "2026-12-28T18:54:18.887391+00:00"}
